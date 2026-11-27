@@ -280,3 +280,13 @@ A proposta não define os pontos abaixo. O código precisa se comportar de algum
 | Persistência e reinício da numeração | Sem gravação; a cada execução, a numeração começa em 001 |
 | Encerramento do programa | Opção `0 - Sair`, necessária para terminar o menu; o fim da entrada também encerra. Não há confirmação, mesmo com pacientes em espera |
 | Cancelamento, correção de cadastro e paciente ausente | Não implementados |
+
+## Identificação
+
+* **Nome da Aluna:** Patrícia Liane
+  
+* **Curso:** Ciência da Computação
+  
+* **Disciplina:** Algoritmos e Pensamento Computacional
+
+* **Professora:** Profa. Karla Sartin
