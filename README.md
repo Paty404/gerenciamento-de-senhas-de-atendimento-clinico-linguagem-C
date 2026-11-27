@@ -1,0 +1,1 @@
+# gerenciamento-de-senhas-de-atendimento-clinico-linguagem-C
